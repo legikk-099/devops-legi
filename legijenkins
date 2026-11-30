@@ -1,0 +1,15 @@
+pipeline {
+    agent any
+    stages {
+        stage("git unload") {
+            steps {
+                git 'https://github.com/legikk-099/devops-legi.git'
+            }
+        }
+		stage("rename") {
+		steps {
+		sh 'mv file1 file4'
+      }
+}	  
+}
+}
